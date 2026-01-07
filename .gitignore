@@ -1,0 +1,24 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Production config with secrets
+appsettings.Production.json
+appsettings.*.json
+!appsettings.json
+!appsettings.Development.json
+
+# Sensitive data
+*.key
+*.pem
+secrets/
+
+
+# Add these lines to your .gitignore if they're not already there
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.vsidx
